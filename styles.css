@@ -1,0 +1,60 @@
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0b0d17;color:#e8eaf2;font-family:system-ui,"Noto Sans Georgian",sans-serif;font-size:15px}
+[hidden]{display:none!important}
+button,summary{background:#1a1d2e;color:inherit;border:1px solid #2a2f4a;border-radius:10px;padding:8px 14px;cursor:pointer;font:inherit}
+button:hover,summary:hover{background:#242944;border-color:#6366f1}
+input,select,textarea{display:block;width:100%;margin-top:4px;padding:10px 12px;font:inherit;color:#e8eaf2;background:#0f1120;border:1px solid #2a2f4a;border-radius:9px}
+#top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:#11131f;border-bottom:1px solid #232740;position:relative;z-index:20}
+.brand{display:flex;gap:8px;align-items:center;font-weight:700;font-size:20px;margin-right:12px}.brand img{width:34px;border-radius:9px}.brand b{color:#8b8cf8}
+#lang{display:flex;gap:4px}#lang .on,#tabs [aria-selected=true]{background:#6366f1;border-color:#6366f1}
+#tplmenu{position:relative}#templates{position:absolute;top:46px;left:0;width:300px;padding:8px;background:#181b2e;border:1px solid #2a2f4a;border-radius:12px;box-shadow:0 16px 40px #000a}
+#templates button{display:block;width:100%;text-align:left;margin-bottom:4px}#meter{margin-left:auto;font-size:12px;color:#8a90ad}#note{font-size:12px;color:#34d399}
+main{display:grid;grid-template-columns:42fr 58fr;gap:14px;padding:14px;height:calc(100vh - 62px)}
+.left,.right{display:flex;flex-direction:column;min-width:0;min-height:0}
+.card{background:#141727;border:1px solid #262b45;border-radius:14px}
+#quick{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;flex:none}#quick button{white-space:nowrap;font-size:13px;padding:6px 10px}
+#assistant.card{flex:1;min-height:0;margin:0;max-width:none;overflow:auto;padding:10px 14px}
+#assistant>h2,#assistant>p:not(#assistant-status){display:none}#assistant-status{margin:0 0 6px;font-size:12px;color:#8a90ad}
+#tabs{display:flex;gap:6px;padding:10px;border-bottom:1px solid #262b45;flex-wrap:wrap}
+.pane{flex:1;min-height:0;overflow:auto;padding:16px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.tools input{flex:1;min-width:220px;margin:0}
+#letter{max-width:760px;margin:auto}label{display:block;margin-bottom:12px;color:#a5abc7;font-size:13px}#editpane textarea{min-height:260px}#editpane .tools{max-width:760px;margin:auto}
+#download{width:100%;background:#6366f1;margin-bottom:8px}
+#preview{background:#fff;color:#111;width:100%;max-width:210mm;min-height:297mm;margin:0 auto;padding:9%;font:15px/1.7 "Noto Serif Georgian",Sylfaen,Georgia,serif;overflow-wrap:anywhere;box-shadow:0 8px 30px #0008}
+#preview p{margin:0 0 6px}#preview .to{margin-left:auto;width:55%}#preview h2{text-align:center;font-size:21px;margin:48px 0 20px}#preview .subject{text-align:center;font-weight:700;margin-bottom:18px}
+#preview .para{text-indent:2.5em;text-align:justify}#preview .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:56px}
+#badge{margin:0 0 10px;font-weight:600}#badge:empty,#report:empty{display:none}.pass{color:#34d399}.fix{color:#fbbf24}.wait{color:#93c5fd}
+#report{white-space:pre-wrap;background:#0f1120;border:1px solid #2a2f4a;border-radius:12px;padding:14px;margin-bottom:10px;line-height:1.6}
+#link{font-size:12px;margin-bottom:10px;color:#8a90ad}h3{font-size:13px;color:#8a90ad;margin:20px 0 8px}
+#comms .msg{background:#1e2237;border-radius:10px;padding:10px 12px;margin-bottom:8px;overflow-wrap:anywhere}#comms b{display:block;color:#8b8cf8;font-size:12px}#comms .peer{background:#12302a}
+dialog{width:min(900px,94vw);max-height:85vh;background:#141727;color:inherit;border:1px solid #2a2f4a;border-radius:16px;padding:20px}dialog::backdrop{background:#000a}
+.dlghead{display:flex;justify-content:space-between;align-items:center}
+#saved{list-style:none;padding:0;margin:0}#saved li{display:flex;gap:6px;margin-bottom:6px}#saved li button:first-child{flex:1;text-align:left}
+#agent-app{--ns-bg:#141727;--ns-surface:#1a1d2e;--ns-text:#e8eaf2;--ns-fg:#e8eaf2;--ns-muted:#8a90ad;--ns-border:#2a2f4a;--ns-primary:#6366f1;--ns-msgbg:#1e2237;--ns-panelbg:#141727;--ns-header-bg:#141727;--ns-header-fg:#e8eaf2;--ns-user-bg:#6366f1;--ns-user-fg:#fff}
+#agent-app,#agent-app *{min-width:0}
+#agent-app .assistant-panels{display:flex;flex-direction:column;gap:8px}#agent-app [data-ns-slot="agents"]{order:-1;margin:0}
+#agent-app .ns-agents{width:auto;min-height:0;max-height:84px;overflow:auto;background:#11131f;color:#e8eaf2;border:1px solid #2a2f4a;border-radius:10px}#agent-app .ns-anode,#agent-app .ns-anode *{background:#1e2237;color:#e8eaf2}
+#agent-app [data-ns-slot="chat"],#agent-app [data-ns-slot="chat"]>*{height:auto;min-height:0;max-height:none}
+#agent-app #ns-msgs{flex:none;height:calc(100vh - 510px);min-height:240px;overflow:hidden auto;overscroll-behavior:contain}
+#agent-app .ns-msg{max-width:92%;overflow-wrap:anywhere}#agent-app pre,#agent-app table{display:block;max-width:100%;overflow-x:auto;min-height:0;padding:10px}
+#agent-app #ns-newchat{display:none}#mic.on{background:#dc2626;border-color:#dc2626}#voice{font-size:13px;color:#a5abc7}
+#chatbar{display:flex;gap:8px;margin-bottom:8px}#chatbar button{font-size:13px;padding:6px 10px}
+#history{list-style:none;margin:0 0 8px;padding:8px;max-height:180px;overflow:auto;background:#11131f;border:1px solid #2a2f4a;border-radius:10px}#history li{display:flex;gap:4px;margin-bottom:4px}#history li button:first-child{flex:1;text-align:left}
+@media(max-width:899px){main{display:block;height:auto}.right{margin-top:12px}#agent-app #ns-msgs{height:45vh}#meter{margin-left:0}}
+@page{size:A4;margin:20mm}
+@media print{:root{color-scheme:light}body{background:#fff}#top,.left,#tabs,.tools,#badge,dialog,#editpane,#auditpane{display:none!important}
+main{display:block;height:auto;padding:0}.right{display:block;background:none;border:0}#sheetwin,#sheetwin[hidden]{display:block!important;overflow:visible;padding:0}
+#preview{min-height:0;max-width:none;padding:0;box-shadow:none;font-size:12pt}}
+/* simpler screen: one template row, a plain chat, three visible steps */
+#tplmenu{display:none}
+#steps{display:flex;gap:28px;margin:0;padding:8px 18px 0;list-style:none;counter-reset:s;font-size:13px;color:#a5abc7}
+#steps li{counter-increment:s;display:flex;gap:8px;align-items:center}#steps li::before{content:counter(s);display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#6366f1;color:#fff;font-size:12px}
+main{height:calc(100vh - 92px);padding-top:8px}
+#quick{flex-wrap:wrap;overflow:visible}
+#assistant-status,#agent-app [data-ns-slot="agents"],#agent-app .ns-header h1,#agent-app details:not(:has(#ns-key)):not(:has(.ns-msg)):has(summary){display:none}
+#agent-app #ns-msgs{height:calc(100vh - 400px);min-height:200px}
+#preview h2{white-space:pre-wrap}
+#verify{background:#059669;border-color:#059669}
+@media(max-width:899px){main{height:auto}#steps{flex-direction:column;gap:6px}#agent-app #ns-msgs{height:45vh}}
+@media print{#steps{display:none}main{height:auto}}

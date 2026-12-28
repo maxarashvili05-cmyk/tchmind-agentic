@@ -1,0 +1,7 @@
+{
+  "protocol": "agentic-web-agent-mcp/v1",
+  "network": "auditor",
+  "front_man": "document_auditor",
+  "available": false,
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}

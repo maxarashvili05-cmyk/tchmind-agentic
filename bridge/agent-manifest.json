@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "tchmind"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}
